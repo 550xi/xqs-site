@@ -42,13 +42,13 @@
 <main>
   <div class="grid">
     <div class="card">
-      <h2>安卓版 <span class="tag">0.19</span></h2>
+      <h2>安卓版 <span class="tag">0.20</span></h2>
       <div class="meta">
         27.4 MB · arm64-v8a · Android 7.0+<br>
         鸿蒙 4.x 及以下可装；鸿蒙 5/6（NEXT）不支持 APK<br>
-        SHA256：<code>519EAFAF0EA9282B04A88868FFE9D9F3BCEFC33CB074A5C548F275E28E765C3F</code>
+        SHA256：<code>494FD9E3C6A9395A25072882B5E25DEEC1836A3CF6554D43E30AA31DDE75F042</code>
       </div>
-      <a class="btn" href="downloads/虚穹枢-Android16-0.19.apk" download>下载 APK</a>
+      <a class="btn" href="downloads/虚穹枢-Android16-0.20.apk" download>下载 APK</a>
       <ol class="steps">
         <li>用文件管理打开 APK，允许未知来源</li>
         <li>安装后打开，等启动页进入主界面</li>
@@ -74,6 +74,7 @@
   <section class="log">
     <h3>更新记录</h3>
     <ul>
+      <li><b>0.20</b>：WebView 允许脚本触发音频播放（setMediaPlaybackRequiresUserGesture(false)）—— 通话 TTS 的 Audio.play() 不再被拦（NotAllowedError）。</li>
       <li><b>0.19</b>：手机「通话」的「说」—— 用 DeepSeek TTS 接管 /api/voice/speak（手机没本地声库/edge-tts）；在设置→声音 选一个声音后，通话回复就会念出来。</li>
       <li><b>0.18</b>：补 MODIFY_AUDIO_SETTINGS 权限 —— WebView 录音（语音/通话）需要它，0.17 点语音会报没有麦克风。</li>
       <li><b>0.17 / PC 0.4</b>：全部数据备份/恢复（设置→数据）；手机脑图（设置→低性能模式切关即可看到脑图）；语音输入（DeepSeek ASR，麦克风授权后点亮「语音」「通话」）。</li>
