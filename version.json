@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-30T13:56:17.432Z",
+  "generatedAt": "2026-12-30T14:41:39.450Z",
   "android": {
-    "version": "0.22",
-    "code": 15,
+    "version": "0.23",
+    "code": 16,
     "minSdk": 24,
     "targetSdk": 36,
     "abi": "arm64-v8a",
-    "file": "downloads/虚穹枢-Android16-0.22.apk",
-    "size": 28718752,
-    "sha256": "B923AC2A2A09F9492CC04CA4128492DB2088F82A72B9EB2E1F8C66F6C0F8DE0B"
+    "file": "downloads/虚穹枢-Android16-0.23.apk",
+    "size": 28715100,
+    "sha256": "AF9B39D708A47C40144BD0971C9518C07F13541761B2CC465AA0758151F13F75"
   },
   "pc": {
-    "version": "0.5",
-    "file": "downloads/虚穹枢-PC-0.5.zip",
-    "size": 45444980,
-    "sha256": "660E9D7E702F185DA2ACD9C9CFE3FC1785E9F7CAA281BF58187E8483E4D8C28E"
+    "version": "0.6",
+    "file": "downloads/虚穹枢-PC-0.6.zip",
+    "size": 44071213,
+    "sha256": "84FCF9445FCB1F7F7F3532954F8A3D88F045C977BEF41366D904694A8639EB89"
   }
 }

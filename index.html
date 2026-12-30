@@ -42,13 +42,13 @@
 <main>
   <div class="grid">
     <div class="card">
-      <h2>安卓版 <span class="tag">0.22</span></h2>
+      <h2>安卓版 <span class="tag">0.23</span></h2>
       <div class="meta">
         27.4 MB · arm64-v8a · Android 7.0+<br>
         鸿蒙 4.x 及以下可装；鸿蒙 5/6（NEXT）不支持 APK<br>
-        SHA256：<code>B923AC2A2A09F9492CC04CA4128492DB2088F82A72B9EB2E1F8C66F6C0F8DE0B</code>
+        SHA256：<code>AF9B39D708A47C40144BD0971C9518C07F13541761B2CC465AA0758151F13F75</code>
       </div>
-      <a class="btn" href="downloads/虚穹枢-Android16-0.22.apk" download>下载 APK</a>
+      <a class="btn" href="downloads/虚穹枢-Android16-0.23.apk" download>下载 APK</a>
       <ol class="steps">
         <li>用文件管理打开 APK，允许未知来源</li>
         <li>安装后打开，等启动页进入主界面</li>
@@ -56,13 +56,13 @@
       </ol>
     </div>
     <div class="card">
-      <h2>Windows 版 <span class="tag">0.5</span></h2>
+      <h2>Windows 版 <span class="tag">0.6</span></h2>
       <div class="meta">
-        43.3 MB · 免安装绿色包 · Windows 10/11<br>
+        42.0 MB · 免安装绿色包 · Windows 10/11<br>
         已内置 Node 运行时，解压即用<br>
-        SHA256：<code>660E9D7E702F185DA2ACD9C9CFE3FC1785E9F7CAA281BF58187E8483E4D8C28E</code>
+        SHA256：<code>84FCF9445FCB1F7F7F3532954F8A3D88F045C977BEF41366D904694A8639EB89</code>
       </div>
-      <a class="btn" href="downloads/虚穹枢-PC-0.5.zip" download>下载 ZIP</a>
+      <a class="btn" href="downloads/虚穹枢-PC-0.6.zip" download>下载 ZIP</a>
       <ol class="steps">
         <li>解压到任意目录（不要放 C 盘系统目录）</li>
         <li>双击「启动虚穹枢.bat」</li>
@@ -74,6 +74,7 @@
   <section class="log">
     <h3>更新记录</h3>
     <ul>
+      <li><b>0.23 / PC 0.6（内核 2.3.39）</b>：移除「天穹世界」接入；设置→更新改为检查官网并一键跳转（版本不一致时询问、最新版提示）；新增上下文防爆（状态提示与发给模型的上下文都有硬上限，超长自动裁剪旧上下文，不动记忆库）；新增清理缓存；修复手机端导出记忆/聊天记录看不到文件（保存到「下载」并弹分享）；确认两端无登录注册、下载即用；记忆导入导出完成 1 万 / 10 万条稳定验证。</li>
       <li><b>0.22</b>：修复手机端 0.21 卡在启动页「正在醒来」的问题：手机 Node 18 没编 ICU，emoji 正则加载即报错；已改成显式码位范围并重新打包。</li>
       <li><b>0.21 / PC 0.5</b>：说话方式成长 —— 只量闲聊句、熟了给原话样例、统计口头禅；她的每句回复可按你的反应筛选（右键/长按「这句对」/「别这么说」），被嫌八股会开提醒窗口，睡前沉淀成「我说话……」；设置新增「说话方式」页。另修 PC 本机听写优先于 DeepSeek 听写模块。</li>
       <li><b>0.20</b>：WebView 允许脚本触发音频播放（setMediaPlaybackRequiresUserGesture(false)）—— 通话 TTS 的 Audio.play() 不再被拦（NotAllowedError）。</li>
