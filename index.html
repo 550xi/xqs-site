@@ -42,13 +42,13 @@
 <main>
   <div class="grid">
     <div class="card">
-      <h2>安卓版 <span class="tag">0.21</span></h2>
+      <h2>安卓版 <span class="tag">0.22</span></h2>
       <div class="meta">
         27.4 MB · arm64-v8a · Android 7.0+<br>
         鸿蒙 4.x 及以下可装；鸿蒙 5/6（NEXT）不支持 APK<br>
-        SHA256：<code>763A5D5DF0E8B395E917402B833C35D65B944D770C786DBFBFB02267ABD09FAA</code>
+        SHA256：<code>B923AC2A2A09F9492CC04CA4128492DB2088F82A72B9EB2E1F8C66F6C0F8DE0B</code>
       </div>
-      <a class="btn" href="downloads/虚穹枢-Android16-0.21.apk" download>下载 APK</a>
+      <a class="btn" href="downloads/虚穹枢-Android16-0.22.apk" download>下载 APK</a>
       <ol class="steps">
         <li>用文件管理打开 APK，允许未知来源</li>
         <li>安装后打开，等启动页进入主界面</li>
@@ -74,6 +74,7 @@
   <section class="log">
     <h3>更新记录</h3>
     <ul>
+      <li><b>0.22</b>：修复手机端 0.21 卡在启动页「正在醒来」的问题：手机 Node 18 没编 ICU，emoji 正则加载即报错；已改成显式码位范围并重新打包。</li>
       <li><b>0.21 / PC 0.5</b>：说话方式成长 —— 只量闲聊句、熟了给原话样例、统计口头禅；她的每句回复可按你的反应筛选（右键/长按「这句对」/「别这么说」），被嫌八股会开提醒窗口，睡前沉淀成「我说话……」；设置新增「说话方式」页。另修 PC 本机听写优先于 DeepSeek 听写模块。</li>
       <li><b>0.20</b>：WebView 允许脚本触发音频播放（setMediaPlaybackRequiresUserGesture(false)）—— 通话 TTS 的 Audio.play() 不再被拦（NotAllowedError）。</li>
       <li><b>0.19</b>：手机「通话」的「说」—— 用 DeepSeek TTS 接管 /api/voice/speak（手机没本地声库/edge-tts）；在设置→声音 选一个声音后，通话回复就会念出来。</li>
