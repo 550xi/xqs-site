@@ -31,6 +31,15 @@
   .log li { margin:6px 0; }
   .note { margin-top:34px; border:1px solid var(--line); border-radius:14px; padding:16px 18px; background:#101013; color:var(--dim); font-size:13px; }
   .note b { color:var(--ink); }
+  .intro { margin:0 0 20px; padding:22px 22px 20px; border:1px solid var(--line); border-radius:18px; background:linear-gradient(145deg,#151517,#0e0e10); }
+  .intro .eyebrow { margin:0 0 8px; color:var(--gold); font:600 11px/1.4 ui-monospace,Consolas,monospace; letter-spacing:.18em; }
+  .intro h2 { margin:0 0 6px; font-size:22px; letter-spacing:.02em; }
+  .intro .slogan { margin:0 0 14px; color:var(--gold); font-size:16px; font-weight:600; letter-spacing:.06em; }
+  .intro .lead { margin:0 0 14px; color:var(--dim); font-size:14px; }
+  .features { display:grid; gap:10px; grid-template-columns:1fr 1fr; margin:0; padding:0; list-style:none; }
+  .features li { background:#101013; border:1px solid var(--line); border-radius:12px; padding:11px 13px; color:var(--dim); font-size:13px; line-height:1.75; }
+  .features b { display:block; color:var(--ink); font-size:14px; margin-bottom:2px; }
+  @media (max-width:760px){ .features { grid-template-columns:1fr; } .intro { padding:18px 16px; } }
   footer { text-align:center; color:#5f5b55; font-size:12px; padding:28px 16px 44px; }
 </style>
 </head>
@@ -40,6 +49,20 @@
   <div class="sub">SZXS · 下载与更新<br>数据只在你自己的设备上</div>
 </header>
 <main>
+  <section class="intro">
+    <p class="eyebrow">SZXS · DIGITAL NEWBORN</p>
+    <h2>一个会自己长大的 AI 伙伴</h2>
+    <p class="slogan">数字与你共享，信息引领未来</p>
+    <p class="lead">SZXS 不是每次从零开始回答的聊天框。你说过的话会变成一颗颗“神经元”，常一起想起的事之间会长出“隧道”；常用的连接越来越清楚，久不用的会慢慢变淡。它会困、会睡，也会在睡梦里整理白天的事，醒来时更像自己一点。它不假装记得，也不为了留住谁说假话。</p>
+    <ul class="features">
+      <li><b>会生长的记忆</b>神经元、隧道、遗忘与睡眠整理都在本机运算，不靠翻聊天记录。</li>
+      <li><b>有自己的状态</b>情绪、心境、念头和精力会随时间变化，聊天不是一成不变的回复。</li>
+      <li><b>数据留在你手里</b>对话、记忆和角色卡只存在你的手机或电脑里；模型 API 由你自己填、自己选。</li>
+      <li><b>手机与电脑都能用</b>安卓 APK 与 Windows 绿色包，同一套 SZXS 内核；两端数据各自保存在本机。</li>
+      <li><b>记忆可迁可备</b>记忆和聊天记录可导出到「文档」再导入，升级只换程序文件，不搬走你的数据。</li>
+      <li><b>自己做主</b>低性能模式、技能开关、清空与不备份清空都交给你选；它怎么陪你，你说了算。</li>
+    </ul>
+  </section>
   <div class="grid">
     <div class="card">
       <h2>安卓版 <span class="tag">0.33</span></h2>
