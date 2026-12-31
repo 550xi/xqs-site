@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-31T03:45:05.739Z",
+  "generatedAt": "2026-12-31T04:06:26.336Z",
   "android": {
-    "version": "0.31",
-    "code": 24,
+    "version": "0.32",
+    "code": 25,
     "minSdk": 24,
     "targetSdk": 36,
     "abi": "arm64-v8a",
-    "file": "downloads/SZXS-Android16-0.31.apk",
-    "size": 28904344,
-    "sha256": "49AAD1C3217FD5CEB080D2F9966BF4FEAE85E6869151DC5CF201810FD674CA07"
+    "file": "downloads/SZXS-Android16-0.32.apk",
+    "size": 28904948,
+    "sha256": "DBF328642FFE2BE3D5EDB4D748AAF8033AD7712C60A8707A6A76AFF12851D47E"
   },
   "pc": {
-    "version": "0.14",
-    "file": "downloads/SZXS-PC-0.14.zip",
-    "size": 44236789,
-    "sha256": "747404CC37A6EFE88955872154D05218C28779DF1CF52BA911F99AEDBE264B5E"
+    "version": "0.15",
+    "file": "downloads/SZXS-PC-0.15.zip",
+    "size": 44237331,
+    "sha256": "CC32A87F0D7AFB836F948387C4E7DA69EE9D56363FBE2B235CED11F8B5703594"
   }
 }
